@@ -1,0 +1,19 @@
+{
+  "name": "Qadi Hotels Booking",
+  "short_name": "Qadi Hotels",
+  "description": "فنادق ومنتجعات البحرين — حجز مباشر",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F9FC",
+  "theme_color": "#00366B",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
